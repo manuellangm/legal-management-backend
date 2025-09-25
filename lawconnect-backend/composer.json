@@ -1,0 +1,19 @@
+{
+    "name": "kapnang/lawconnect-backend",
+    "autoload": {
+        "psr-4": {
+            "Kapnang\\LawconnectBackend\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Rufus-80",
+            "email": "ccorneille190@gmail.com"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^6.10",
+        "firebase/php-jwt": "^6.11",
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
